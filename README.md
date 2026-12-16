@@ -12,6 +12,10 @@ I'm an applied AI engineer based in Nigeria (UTC+1). I build AI applications and
 
 These are independent projects, not production systems with paying users.
 
+## Open source
+
+- **[UK AISI Inspect AI (PR #7393)](https://github.com/UKGovernmentBEIS/inspect_ai/pull/7393)** fixed `krippendorff_alpha()` so `NaN` ratings and custom `to_float` abstentions are omitted as missing values instead of silently corrupting nominal, ordinal and interval agreement scores, with 17 regression tests merged into `main`.
+
 ## What I use
 
 - Python, FastAPI, Pydantic, SQLite
